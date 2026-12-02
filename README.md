@@ -1,28 +1,67 @@
-# Olá Mundo 👋, Eu sou Beatriz :) 
-- 😊 Sou formada em **Tecnologia da Informação** pelo Instituto Federal da Bahia;
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A3D,50:F2436F,100:7F5AF0&height=200&section=header&text=Beatriz%20Rab%C3%AAlo&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Back-end%20%C2%B7%20An%C3%A1lise%20de%20Sistemas%20%C2%B7%20Salvador%2FBA&descAlignY=58&descSize=18&animation=fadeIn" />
 
-- 🏫 Graduando em **Análise e Desenvolvimento de Sistemas**;
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=F2436F&center=true&vCenter=true&width=560&lines=Transformo+regras+de+neg%C3%B3cio+em+sistemas+%F0%9F%92%A1;C%23+%C2%B7+.NET+%C2%B7+Java+%C2%B7+Spring+Boot;C%C3%B3digo+limpo+%C3%A9+meu+idioma+favorito+%E2%9C%A8" alt="Texto animado" />
+</div>
 
-- 😍 Apaixonada por todo esse mundo da tecnologia!
+## 🌅 Sobre mim
 
-- ❤️ Meu coração bate mais forte quando se trata de **desenvolvimento back-end**, mas estou mergulhando de cabeça no universo do **front-end**, aprendendo **HTML5 e CSS3** para aprimorar ainda mais minhas habilidades;
+- 💼 Desenvolvedora **back-end** e **analista de sistemas**
+- 🎓 Formada em **Análise e Desenvolvimento de Sistemas** pela **Wyden**
+- 🏫 Formada em **Tecnologia da Informação** pelo **IFBA**
+- 📱 Também crio apps web e mobile com **React** e **React Native**
+- 🌴 Direto de **Salvador, Bahia**
 
-- 💻 Com **pensamento computacional** sempre aplicando principios de **códidos limpos** e **eficientes**.
+## 🛠️ Stack
 
-# Linguagens e Tecnologias que utilizo:
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![SQL SERVER](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![JAVA](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![SPRING BOOT](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GIT](https://img.shields.io/badge/Git-E34F26?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
 
-![Beatriz GitHub](https://github-readme-stats.vercel.app/api/top-langs/?username=beatrizrabelo&show_icons=true&hide_progress=true)
+**Back-end**<br>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,python" alt="Back-end" />
 
+**Front-end e mobile**<br>
+<img src="https://skillicons.dev/icons?i=ts,react,html,css" alt="Front-end e mobile" />
 
-📪 Se você quer saber mais sobre mim, discutir um projeto ou simplesmente trocar ideias, **entre em contato**! Estou ansiosa para embarcar nessa jornada ao seu lado 😃.
+**Banco de dados e ferramentas**<br>
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" alt="Ferramentas" /><br>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato.biapbr@gmail.com)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beatriz-rabel0/)
+</div>
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%">
+      <b>🎬 <a href="https://github.com/beatrizrabelo/moviesbox">MoviesBox</a></b><br>
+      App mobile para descobrir, pesquisar e favoritar filmes com a API do TMDB.<br>
+      <sub>React Native · Expo · TypeScript</sub>
+    </td>
+    <td width="50%">
+      <b>📚 <a href="https://github.com/beatrizrabelo/editorabooks">EditoraBooks</a></b><br>
+      Projeto de Big Data em Python.<br>
+      <sub>Python</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🌐 <a href="https://github.com/beatrizrabelo/sistema-spring-react">Sistema Spring + React</a></b><br>
+      Aplicação full stack com API em Spring Boot e interface em React.<br>
+      <sub>Java · Spring Boot · React</sub>
+    </td>
+    <td width="50%">
+      <b>🔐 <a href="https://github.com/beatrizrabelo/sistema-login">Sistema de Login</a></b><br>
+      Controle de permissões de acesso para usuários.<br>
+      <sub>C# · .NET</sub>
+    </td>
+  </tr>
+</table>
+
+## 📫 Vamos conversar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/beatriz-rabel0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contato.biapbr@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A3D,50:F2436F,100:7F5AF0&height=110&section=footer" />
