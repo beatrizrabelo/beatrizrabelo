@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="96" viewBox="0 0 854 96" role="img" aria-label="Back-end (C#, .NET, Java) · Salvador, BA">
+  <defs>
+    <linearGradient id="borda" gradientUnits="userSpaceOnUse" x1="119" y1="0" x2="735" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font: 700 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1F2328; }
+    .s { font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636E; }
+    .e { font: 24px 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif; }
+  </style>
+
+  <rect x="119" y="10" width="300" height="76" rx="14" fill="#9333EA" fill-opacity="0.04" stroke="url(#borda)" stroke-width="1.5"/>
+  <text class="e" x="141" y="57">💼</text>
+  <text class="t" x="179" y="43">Back-end</text>
+  <text class="s" x="179" y="64">C# · .NET · Java · SQL Server</text>
+
+  <rect x="435" y="10" width="300" height="76" rx="14" fill="#9333EA" fill-opacity="0.04" stroke="url(#borda)" stroke-width="1.5"/>
+  <text class="e" x="457" y="57">📍</text>
+  <text class="t" x="495" y="43">Salvador, BA</text>
+  <text class="s" x="495" y="64">Bahia, Brasil</text>
+</svg>

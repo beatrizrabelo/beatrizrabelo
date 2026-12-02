@@ -3,18 +3,14 @@
   <img width="100%" alt="Beatriz Rabêlo" src="https://raw.githubusercontent.com/beatrizrabelo/beatrizrabelo/main/assets/header-light.svg" />
 </picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Desenvolvedora_Back--end-FF8A3D?style=for-the-badge" alt="Desenvolvedora Back-end" />
-  <img src="https://img.shields.io/badge/Analista_de_Sistemas-F2436F?style=for-the-badge" alt="Analista de Sistemas" />
-  <img src="https://img.shields.io/badge/Salvador%2C_BA-7F5AF0?style=for-the-badge" alt="Salvador, BA" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beatrizrabelo/beatrizrabelo/main/assets/cards-dark.svg" />
+  <img width="100%" alt="Back-end (C#, .NET, Java, SQL Server) · Salvador, BA" src="https://raw.githubusercontent.com/beatrizrabelo/beatrizrabelo/main/assets/cards-light.svg" />
+</picture>
 
-## 🌅 Sobre mim
+## 👩🏽‍💻 Sobre mim
 
-- 💼 Desenvolvedora **back-end** e **analista de sistemas**
-- 🎓 Formada em **Análise e Desenvolvimento de Sistemas** pela **Wyden**
-- 🏫 Formada em **Tecnologia da Informação** pelo **IFBA**
-- 📱 Também crio apps web e mobile com **React** e **React Native**
+Sou desenvolvedora back-end e analista de sistemas. Desenvolvo sistemas com C#, .NET e SQL Server e também tenho experiência com Java e Spring Boot. Atuo da análise de requisitos à entrega, transformando regras de negócio em soluções organizadas, seguras e fáceis de manter. Também crio aplicações web e mobile com React, React Native e TypeScript.
 
 ## 🛠️ Stack
 
