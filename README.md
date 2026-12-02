@@ -10,7 +10,7 @@
 
 ## 👩🏽‍💻 Sobre mim
 
-Sou desenvolvedora back-end e analista de sistemas. Desenvolvo sistemas com C#, .NET e SQL Server e também tenho experiência com Java e Spring Boot. Atuo da análise de requisitos à entrega, transformando regras de negócio em soluções organizadas, seguras e fáceis de manter. Também crio aplicações web e mobile com React, React Native e TypeScript.
+Sou desenvolvedora back-end e analista de sistemas. Desenvolvo sistemas com C#, .NET e SQL Server e também tenho experiência com Java e Spring Boot. Construo APIs REST bem estruturadas, com foco em desempenho, segurança e boas práticas. Também crio aplicações web e mobile com React, React Native e TypeScript.
 
 ## 🛠️ Stack
 
