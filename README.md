@@ -1,4 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A3D,50:F2436F,100:7F5AF0&height=200&section=header&text=Beatriz%20Rab%C3%AAlo&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Back-end%20%C2%B7%20An%C3%A1lise%20de%20Sistemas%20%C2%B7%20Salvador%2FBA&descAlignY=58&descSize=18&animation=fadeIn" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beatrizrabelo/beatrizrabelo/main/assets/header-dark.svg" />
+  <img width="100%" alt="Beatriz Rabêlo" src="https://raw.githubusercontent.com/beatrizrabelo/beatrizrabelo/main/assets/header-light.svg" />
+</picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Desenvolvedora_Back--end-FF8A3D?style=for-the-badge" alt="Desenvolvedora Back-end" />
@@ -65,4 +68,4 @@
   <a href="mailto:contato.biapbr@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A3D,50:F2436F,100:7F5AF0&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:B794F4,100:7F5AF0&height=110&section=footer" />
